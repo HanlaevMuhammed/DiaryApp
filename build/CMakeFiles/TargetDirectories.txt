@@ -1,0 +1,5 @@
+/Users/hanlaevm5/Desktop/Курсовая/build/CMakeFiles/DiaryApp.dir
+/Users/hanlaevm5/Desktop/Курсовая/build/CMakeFiles/edit_cache.dir
+/Users/hanlaevm5/Desktop/Курсовая/build/CMakeFiles/rebuild_cache.dir
+/Users/hanlaevm5/Desktop/Курсовая/build/CMakeFiles/DiaryApp_autogen_timestamp_deps.dir
+/Users/hanlaevm5/Desktop/Курсовая/build/CMakeFiles/DiaryApp_autogen.dir
